@@ -21,4 +21,4 @@ Welcome to the utvecklingsmetoder wiki!
 
 # Arbetes planering
 * Kanban 
-* Skydda Main med _Require approvals_ från någon annan 
+* Skydda Main med *Require approvals* från någon annan 
