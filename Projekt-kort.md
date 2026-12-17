@@ -35,6 +35,9 @@ Syften är att effektivisera arbetet med att göra det lättare med att register
 **Kunder:** Boka behandlingen  och betalning kommer vara lättare med att det händer via lösningen eller i samband med besökte 
 
 ---
+# MVP
+
+---
 
 ## Metod
 
