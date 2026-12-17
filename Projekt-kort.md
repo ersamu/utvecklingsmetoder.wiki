@@ -29,7 +29,9 @@ Syften är att effektivisera arbetet med att göra det lättare med att register
 ## Målgrupper 
 
 **Britt-Mari:** Vill har en ögonblick behandlingar, tider, priser, betalning och bokning för dagen 
+
 **Personal:** Behöver se bokning, registerna kunder, se bokade tider så de inte krockar  och se vilka som har betalat.
+
 **Kunder:** Boka behandlingen  och betalning kommer vara lättare med att det händer via lösningen eller i samband med besökte 
 
 ---
