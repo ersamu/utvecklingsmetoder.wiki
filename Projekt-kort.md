@@ -9,6 +9,14 @@ Welcome to the utvecklingsmetoder wiki!
 ---
 
 # Mål
-- Skriv Wiki
-- Skriv Wiki
-- Skriv Wiki
+* Skriv Wiki Behov
+* Skriv Wiki Projektkort
+* Skriv Wiki Risker 
+* Skriv Wiki Uppföljning 
+* Skriv Wiki Reflektion
+
+
+---
+
+# Arbetes planering
+* Kanban 
