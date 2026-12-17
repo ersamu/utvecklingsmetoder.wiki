@@ -22,7 +22,7 @@ Welcome to the utvecklingsmetoder wiki!
 * Skriv Wiki Reflektion
 * Skapa Pipeline 
 * Skapa koden
-
+* Skriv Readme 
 ---
 
 # Arbetes planering
