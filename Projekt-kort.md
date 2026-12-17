@@ -14,9 +14,11 @@ Welcome to the utvecklingsmetoder wiki!
 * Skriv Wiki Risker 
 * Skriv Wiki Uppföljning 
 * Skriv Wiki Reflektion
-
+* Skapa Pipeline 
+* Skapa koden
 
 ---
 
 # Arbetes planering
 * Kanban 
+* Skydda Main med _Require approvals_ från någon annan 
