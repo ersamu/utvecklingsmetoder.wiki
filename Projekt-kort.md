@@ -22,7 +22,8 @@ Britt-Mari vill ha en sida där man kan lätt registerna kunder, lättare att bo
 
 ## Syfte
 
-Syften är att effektivisera arbetet med att göra det lättare med att register kunder så att man kan ha mer koll om de betalade eller inte, har det lättare att sätta upp tider och lättare se de bokade tider. Man ska göra det lättare för arbetarna med att ha koll på allt.   
+Syften är att effektivisera arbetet med att göra det lättare med att register kunder så att man kan ha mer koll om de betalade eller inte, har det lättare att sätta upp tider och lättare se de bokade tider. Man ska göra det lättare för arbetarna med att ha koll på allt.
+   
 ---
 
 ## Målgrupper 
