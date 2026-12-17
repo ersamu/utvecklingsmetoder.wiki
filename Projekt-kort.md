@@ -15,16 +15,32 @@ Welcome to the utvecklingsmetoder wiki!
 ---
 
 # Mål
-* Skriv Wiki Behov  🔵 
-* Skriv Wiki Projektkort  🔵 
-* Skriv Wiki Risker 
-* Skriv Wiki Uppföljning 
-* Skriv Wiki Reflektion
-* Skapa Pipeline 
-* Skapa koden
-* Skriv Readme 
+Britt-Mari
 ---
+# Syfte
 
+
+--
+#Målgrupper 
+
+
+--
+#Metod
+
+
+--
+#Roller
+
+
+--
+#Definition of Done
+
+
+--
+#Avgränsning
+
+
+--
 # Arbetes planering
 * Kanban 
 * Skydda Main med **Require approvals** från någon annan 
