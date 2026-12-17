@@ -17,27 +17,27 @@ Welcome to the utvecklingsmetoder wiki!
 # Mål
  Britt-Mari
 ---
-#Syfte
+# Syfte
 
 
 --
-#Målgrupper 
+# Målgrupper 
 
 
 --
-#Metod
+# Metod
 
 
 --
-#Roller
+# Roller
 
 
 --
-#Definition of Done
+# Definition of Done
 
 
 --
-#Avgränsning
+# Avgränsning
 
 
 --
