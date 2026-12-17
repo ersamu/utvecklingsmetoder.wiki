@@ -62,7 +62,9 @@ Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör 
 
 * Det 'går' att betala med kort eller swish och visar för arbeta vilka som har eller inte har betalat 
 
-* Grundläggande felhantering och testning är utförd utan blockeringar.
+* Grundläggande felhantering och testning är utförd utan blockeringar
+
+* mergad via pull request, pipelinen är grön och acceptansen criteria är uppfyllda 
 
 ---
 
