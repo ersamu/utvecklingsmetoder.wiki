@@ -19,30 +19,37 @@ Welcome to the utvecklingsmetoder wiki!
 Britt-Mari vill ha en sida där man kan lätt registerna kunder, lättare att boka utan att tider crossars, kunna har koll på behandling och deras tid och priser. Ett sätt att man kan betala med kort eller switch och att man kan se vilka som inte har betalat. Man ska också kunna se dagens bokningar med kund, frisör, behandling och om betalningen är klar
 
 ---
+
 ## Syfte
 
-
+Syften är att effektivisera arbetet med att göra det lättare med att register kunder så att man kan ha mer koll om de betalade eller inte, har det lättare att sätta upp tider och lättare se de bokade tider. Man ska göra det lättare för arbetarna med att ha koll på allt.   
 ---
+
 ## Målgrupper 
 
 
 ---
+
 ## Metod
 
 
 ---
+
 ## Roller
 
 
 ---
+
 ## Definition of Done
 
 
 ---
+
 ## Avgränsning
 
 
 ---
+
 ## Arbetes planering
 * Kanban 
 * Skydda Main med **Require approvals** från någon annan 
