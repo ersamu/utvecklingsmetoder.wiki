@@ -1,1 +1,7 @@
-Welcome to the utvecklingsmetoder wiki!
+# Risker
+
+## Sannolikhet
+
+## Påverkan
+
+## Åtgärd
