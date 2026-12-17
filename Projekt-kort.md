@@ -44,6 +44,11 @@ Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör 
 
 ## Roller
 
+**Utvecklare:** Alla
+
+**Britt-Mari:**
+
+**Flöde handlare:**
 
 ---
 
