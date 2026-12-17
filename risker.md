@@ -8,7 +8,18 @@
 **Åtgärd** uppdaterad planering utifrån aktiva gruppmedlemmar. Prioritering av Kanban-backloggen och inte akuta önskemål får vänta.
 
 ## Tekniska problem
-**Sannolikhet** mellan
-**Påverkan** om vi fastnar i problem med program som används för programmering eller att koden vi skriver inte gör det som vi önskar att göra, riskerar vår arbetsmetod att påverkas. Kanske inte hinner uppdatera Kanbantavlan, granska Pull Requests eller skriva dokumentation (wiki).
+**Sannolikhet** medel
 
-## Bristande testning
+**Påverkan** om vi fastnar i problem med program som används för programmering eller att koden vi skriver inte gör det som vi önskar att den ska göra, riskerar vår arbetsmetod att påverkas. Risk att inte hinna uppdatera Kanbantavlan, granska Pull Requests eller skriva dokumentation.
+
+**Åtgärd** vi använder HTML, CSS och JavaScript som alla i gruppen har kunskap om. Vi använder inte API eller databas.
+
+## Otydliga krav
+
+Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, hur betalning registreras, eller hur man skiljer kunder med samma namn.
+
+**Sannolikhet** medel
+
+**Påverkan** riskerar att bygga funktionalitet som inte motsvarar det Britt-Marie önskar och behöver göras om i så fall.
+
+**Åtgärd** vi gör och dokumenterar antaganden, innan vi börjar koda. Ändrar i Kanbantavlan vid behov.
