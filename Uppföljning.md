@@ -11,17 +11,17 @@ Datum: 2026-12-17
 
 Deltagare: Sepehr Shabani, Eric samuelsson, Eric jägare
 
-3. Vad har vi gjort?
+1. Vad har vi gjort?
 
 gruppen har skapat en gemensam repository, börjar göra klart wiki korten, ska börja skriva koden. 
 
-4. Vilka problem har vi upptäckt
+2. Vilka problem har vi upptäckt
 vi har för lite tid så valde vi kanban som metod eftersom allt arbete går snabbare och man jobbar mer flexibel.
 
-5. vilka beslut har vi fattat?
+3. vilka beslut har vi fattat?
 vi valde kanban som metod, och html,css,javascript som programmeingspråk.
 
-6. Behöver vi ändra något 
+4. Behöver vi ändra något 
 nej inte just nu
 
 #  Uppföljning av risker
@@ -34,5 +34,18 @@ Exempel på risker vår team ska ha koll på:
 
 3. otydlig kommunikation som kan leda till brus alltså missförstånd som leder till att arbetet utvecklas på ett felt sätt. 
 
+
+# Förbättringar under projektet
+
+
+
+# Avslutande reflektion 
+
+Vi ska diskutera;
+
+1. vad fungerade bra under projektet?
+2. vad kunde ha gjorts bättre?
+3. hur fungerade samarbetet?
+4. vad lärde vi oss av arbetsättet. 
 
 
