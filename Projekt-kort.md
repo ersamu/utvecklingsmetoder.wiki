@@ -38,13 +38,13 @@ Syften är att effektivisera arbetet med att göra det lättare med att register
 ## MVP
 
 MVP 1:
-User story: Som salongägare eller frisör, vill jag kunna boka in en kund på en ledig tid hos en vald frisör, utan att en frisör blir dubbelbokad
+User story: Som ägaren eller frisör, vill jag kunna boka in en kund på en ledig tid hos en vald frisör, utan att en frisör blir dubbelbokad
 
 MVP 2:
-User story: salongen vill hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
+User story: Jag vill hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
 
 MVP 3: 
-User story: salongen vill registrera kunder (namn, telefon, e-post) och hitta dem igen
+User story: Jag vill registrera kunder (namn, telefon, e-post) och hitta dem igen
 
 ---
 
