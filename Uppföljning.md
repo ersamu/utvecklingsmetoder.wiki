@@ -15,8 +15,8 @@ Deltagare: Sepehr Shabani, Eric samuelsson, Eric jägare
 
 gruppen har skapat en gemensam repository, börjar göra klart wiki korten, ska börja skriva koden. 
 
-2. Vilka problem har vi upptäckt
-vi har för lite tid så valde vi kanban som metod eftersom allt arbete går snabbare och man jobbar mer flexibel.
+2. Vilka problem har vi upptäckt?
+vi har för lite tid så valde vi kanban som metod eftersom allt arbete går snabbare och man jobbar mer flexibel. man kan prioritera den funktion som är viktigast och jobba på den. 
 
 3. vilka beslut har vi fattat?
 vi valde kanban som metod, och html,css,javascript som programmeingspråk.
