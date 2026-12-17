@@ -68,6 +68,11 @@ Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör 
 
 ## Avgränsning
 
+Vad ska ingå: Kundregistrering, bokning utan krockar, behandlingslista, hantering/visning av kort- och Swishbetalningar, lista över obetalda poster samt översikt över dagens bokningar.
+- ändring förväntas/grop diskussion
+
+Vad ska inte ingå: 
+- grop diskussion
 
 ---
 
