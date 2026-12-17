@@ -38,7 +38,7 @@ Syften är att effektivisera arbetet med att göra det lättare med att register
 
 ## Metod
 
-Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör så att ingen i gruppen kommer att vara utanför med hur koden är och hur den funkar. Vi kommer att använda co-pilot AI som stöd för att den viss i github och då kan se hela koden direkt och gör det bättre med att hjälpa oss med koden 
+Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör så att ingen i gruppen kommer att vara utanför med hur koden är och hur den funkar. Vi kommer att använda co-pilot AI som stöd för att den viss i github och då kan se hela koden direkt och gör det bättre med att hjälpa oss med koden. Vi använder Kanban över Scrum för att vi kan inte mötas varje dag och vi har Team så vi kan skriva om vad vi jobbar med eller fråga vad som är kvar att göra. Scrum möten tar mycket tid som kan använda att  till projekten när vi behöver mest ha små team möten och små diskussion. 
 
 ---
 
@@ -67,12 +67,7 @@ Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör 
 ---
 
 ## Avgränsning
-
-Vad ska ingå: Kundregistrering, bokning utan krockar, behandlingslista, hantering/visning av kort- och Swishbetalningar, lista över obetalda poster samt översikt över dagens bokningar.
-- ändring förväntas/grop diskussion
-
-Vad ska inte ingå: 
-- grop diskussion
+Vi kommer inte använda databaser och vi kommer inte låta AI göra allt utan at vi förstå vad den gör 
 
 ---
 
