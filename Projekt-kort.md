@@ -38,6 +38,7 @@ Syften är att effektivisera arbetet med att göra det lättare med att register
 
 ## Metod
 
+Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör så att ingen i gruppen kommer att vara utanför med hur koden är och hur den funkar. Vi kommer att använda co-pilot AI som stöd för att den viss i github och då kan se hela koden direkt och gör det bättre med att hjälpa oss med koden 
 
 ---
 
