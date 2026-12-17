@@ -16,7 +16,7 @@ Welcome to the utvecklingsmetoder wiki!
 
 ## Mål
 
-Britt-Mari vill ha en sida där man kan lätt registerna kunder, lättare att boka utan att tider crossars, kunna har koll på behandling och deras tid och priser. Ett sätt att man kan betala med kort eller switch och att man kan se vilka som inte har betalat. Man ska också kunna se dagens bokningar med kund, frisör, behandling och om betalningen är klar
+Britt-Mari vill ha en sida där man kan lätt registerna kunder, lättare att boka utan att tider crossars, kunna har koll på behandling och deras tid och priser. Ett sätt att man kan betala med kort eller swish och att man kan se vilka som inte har betalat. Man ska också kunna se dagens bokningar med kund, frisör, behandling och om betalningen är klar
 
 ---
 
@@ -54,6 +54,15 @@ Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör 
 
 ## Definition of Done
 
+* Det går att registerna en ny kund och koppla kunden till bokning  
+
+* Det går att boka tider och systemet förhindrar eller varar om det är redan bokat på den tiden
+
+* Behandling med tid och pris finns uppsatta när man boka sin tid
+
+* Det 'går' att betala med kort eller swish och visar för arbeta vilka som har eller inte har betalat 
+
+* Grundläggande felhantering och testning är utförd utan blockeringar.
 
 ---
 
