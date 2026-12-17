@@ -12,7 +12,7 @@
 
 **Påverkan** om vi fastnar i problem med program som används för programmering eller att koden vi skriver inte gör det som vi önskar att den ska göra, riskerar vår arbetsmetod att påverkas. Risk att inte hinna uppdatera Kanbantavlan, granska Pull Requests eller skriva dokumentation.
 
-**Åtgärd** vi använder HTML, CSS och JavaScript som alla i gruppen har kunskap om. Vi använder AI för kodning. Vi använder inte API eller databas.
+**Åtgärd** vi använder HTML, CSS och JavaScript som alla i gruppen har kunskap om. Vi använder AI för kodning och felsökning. Vi använder inte API eller databas.
 
 ## Otydliga krav
 
@@ -22,4 +22,4 @@ Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, hu
 
 **Påverkan** riskerar att bygga funktionalitet som inte motsvarar det Britt-Marie önskar och behöver göras om i så fall.
 
-**Åtgärd** vi gör och dokumenterar antaganden, innan vi börjar koda. Uppdaterar Kanbantavlan vid behov och gör prioriteringar.
+**Åtgärd** vi gör och dokumenterar antaganden i wiki, innan vi börjar koda. Uppdaterar Kanbantavlan vid behov och gör prioriteringar.
