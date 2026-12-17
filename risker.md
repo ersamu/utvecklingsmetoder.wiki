@@ -12,7 +12,7 @@
 
 **Påverkan** om vi fastnar i problem med program som används för programmering eller att koden vi skriver inte gör det som vi önskar att den ska göra, riskerar vår arbetsmetod att påverkas. Risk att inte hinna uppdatera Kanbantavlan, granska Pull Requests eller skriva dokumentation.
 
-**Åtgärd** vi använder HTML, CSS och JavaScript som alla i gruppen har kunskap om. Vi använder inte API eller databas.
+**Åtgärd** vi använder HTML, CSS och JavaScript som alla i gruppen har kunskap om. Vi använder AI för kodning. Vi använder inte API eller databas.
 
 ## Otydliga krav
 
