@@ -13,35 +13,34 @@ Welcome to the utvecklingsmetoder wiki!
 
 
 ---
-
-#Mål
+## Mål
 
 Britt-Mari vill ha en sida där man kan lätt registerna kunder, lättare att boka utan att tider crossars, kunna har koll på behandling och deras tid och priser. Ett sätt att man kan betala med kort eller switch och att man kan se vilka som inte har betalat. Man ska också kunna se dagens bokningar med kund, frisör, behandling och om betalningen är klar
 ---
-# Syfte
+## Syfte
 
 
 ---
-# Målgrupper 
+## Målgrupper 
 
 
 ---
-# Metod
+## Metod
 
 
 ---
-# Roller
+## Roller
 
 
 ---
-# Definition of Done
+## Definition of Done
 
 
 ---
-# Avgränsning
+## Avgränsning
 
 
 ---
-# Arbetes planering
+## Arbetes planering
 * Kanban 
 * Skydda Main med **Require approvals** från någon annan 
