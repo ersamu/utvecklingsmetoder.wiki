@@ -5,7 +5,7 @@ Syftet med uppföljningen är att kontrollera hur projektet utvecklas, om vi fö
 
 Vi följer upp arbetet för att kunna förbättra samarbetet, prioritera rätt funktioner och säkerställa att vi utveckla ett fungerande bokningssystem för Hårresande AB. 
 
-2. Avstämning
+# Avstämning
 
 Datum: 2026-12-17
 
@@ -16,3 +16,23 @@ Deltagare: Sepehr Shabani, Eric samuelsson, Eric jägare
 gruppen har skapat en gemensam repository, börjar göra klart wiki korten, ska börja skriva koden. 
 
 4. Vilka problem har vi upptäckt
+vi har för lite tid så valde vi kanban som metod eftersom allt arbete går snabbare och man jobbar mer flexibel.
+
+5. vilka beslut har vi fattat?
+vi valde kanban som metod, och html,css,javascript som programmeingspråk.
+
+6. Behöver vi ändra något 
+nej inte just nu
+
+#  Uppföljning av risker
+
+Exempel på risker vår team ska ha koll på:
+
+1. tidsbrist som kan leda till att funktioner inte blir helt färdiga.
+
+2. Tekniska problem som kan försena utvecklingen.
+
+3. otydlig kommunikation som kan leda till brus alltså missförstånd som leder till att arbetet utvecklas på ett felt sätt. 
+
+
+
