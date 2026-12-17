@@ -41,10 +41,10 @@ MVP 1:
 User story: Som ägaren eller frisör, vill jag kunna boka in en kund på en ledig tid hos en vald frisör, utan att en frisör blir dubbelbokad
 
 MVP 2:
-User story: Jag vill hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
+User story: Britt-Mari vill hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
 
 MVP 3: 
-User story: Jag vill registrera kunder (namn, telefon, e-post) och hitta dem igen
+User story: Britt-Mari vill registrera kunder (namn, telefon, e-post) och hitta dem igen
 
 ---
 
