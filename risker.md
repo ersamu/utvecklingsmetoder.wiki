@@ -22,4 +22,4 @@ Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, hu
 
 **Påverkan** riskerar att bygga funktionalitet som inte motsvarar det Britt-Marie önskar och behöver göras om i så fall.
 
-**Åtgärd** vi gör och dokumenterar antaganden, innan vi börjar koda. Ändrar i Kanbantavlan vid behov.
+**Åtgärd** vi gör och dokumenterar antaganden, innan vi börjar koda. Uppdaterar Kanbantavlan vid behov och gör prioriteringar.
