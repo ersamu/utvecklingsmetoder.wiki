@@ -46,7 +46,8 @@ User story: Britt-Mari vill registrera kunder (namn, telefon, e-post) och hitta 
 
 ## Metod
 
-Vi använder HTML, CSS och JS för att all i gruppen kan använda dem. det gör så att ingen i gruppen kommer att vara utanför med hur koden är och hur den funkar. Vi kommer att använda co-pilot AI som stöd för att den viss i github och då kan se hela koden direkt och gör det bättre med att hjälpa oss med koden. Vi använder Kanban över Scrum för att vi kan inte mötas varje dag och vi har Team så vi kan skriva om vad vi jobbar med eller fråga vad som är kvar att göra. Scrum möten tar mycket tid som kan använda att  till projekten när vi behöver mest ha små team möten och små diskussion. 
+Vi använder HTML, CSS och JS för att alla i gruppen kan använda dem. Det gör så att ingen hamnar utanför när det gäller hur koden ser ut och hur den funkar. Vi kommer att använda Copilot AI som stöd eftersom den finns i GitHub och då kan se hela koden direkt, vilket gör det bättre när vi behöver hjälp med koden. Vi använder Kanban i stället för Scrum eftersom vi inte kan ses varje dag, och vi har Teams så vi kan skriva vad vi jobbar med eller fråga vad som är kvar att göra. Scrum-möten tar mycket tid som vi kan lägga på projektet, när vi egentligen mest behöver små teammöten och korta diskussioner.
+
 
 ---
 
