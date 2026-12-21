@@ -75,10 +75,13 @@ Vi använder HTML, CSS och JS för att alla i gruppen kan använda dem. Det gör
 ---
 
 ## Avgränsning
-Vi kommer inte använda databaser och vi kommer inte låta AI göra allt utan at vi förstå vad den gör 
+Vi kommer inte använda databas, göra riktiga betalningar, inga riktiga SMS eller mail och vi kommer inte låta AI göra allt utan att vi förstå vad den gör. 
 
 ---
 
 ## Arbetes planering
 * Kanban 
 * Skydda Main med **Require approvals** från någon annan 
+* Kanban pull: Vi drar nya kort uppifrån toppen av Backlog -> Att göra -> Pågår först när det finns ledig plats.
+* WIP-limit: Max 2 kort får ligga i Pågår samtidigt (och max 1 kort per person) för att minska flaskhalsar och se till att uppgifter blir helt klara.
+* Mobb- och granskningsregel: Koden skrivs i mobb/gemensamt och flyttas till Test/Granskning när en Pull Request öppnas.
