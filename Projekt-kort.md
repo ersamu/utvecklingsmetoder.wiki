@@ -33,8 +33,8 @@ Syften är att effektivisera arbetet med att göra det lättare att registrera k
 ## MVP
 
 MVP 1:
-User story: Som ägaren eller frisör, vill jag kunna boka in en kund på en ledig tid hos en vald frisör, utan att en frisör blir dubbelbokad. Acceptance criteria: * Jag kan inte spara en bokning om vald frisör är redan bokad den tiden * ett felmeddelande visas vid försök till dubbelbokning * om bokning går igenom, ser jag den i bokningslistan (med kund, frisör och tid). * jag ser att tiden är upptagen för den frisören
-Tasks: * formulär med val av kund, frisör och tid * kontroll av lediga tider * visar ett felmeddelande vid försök till dubbelbokning * uppdaterad bokningslista
+User story: Som ägaren eller frisör, vill jag kunna boka in en kund på en ledig tid hos en vald frisör, utan att en frisör blir dubbelbokad. Acceptance criteria: *Jag kan inte spara en bokning om vald frisör är redan bokad den tiden* ett felmeddelande visas vid försök till dubbelbokning *om bokning går igenom, ser jag den i bokningslistan (med kund, frisör och tid).* jag ser att tiden är upptagen för den frisören
+Tasks: *formulär med val av kund, frisör och tid* kontroll av lediga tider *visar ett felmeddelande vid försök till dubbelbokning* uppdaterad bokningslista
 
 MVP 2:
 User story: Som ägare vill jag hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
