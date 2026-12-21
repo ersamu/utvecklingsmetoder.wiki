@@ -36,10 +36,19 @@ User story: Som ägaren eller frisör, vill jag kunna boka in en kund på en led
 Tasks: * formulär med val av kund, frisör och tid * kontroll av lediga tider * visar ett felmeddelande vid försök till dubbelbokning * uppdaterad bokningslista
 
 MVP 2:
-User story: Britt-Mari vill hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
+User story: Som ägare vill jag hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
 
 MVP 3: 
-User story: Britt-Mari vill registrera kunder (namn, telefon, e-post) och hitta dem igen
+User story: Som ägare vill jag registrera kunder (namn, telefon, e-post) och hitta dem igen
+
+MVP 4:
+User story: Som ägare eller frisör vill jag registrera betalning med kort eller swish och se vem som inte har betalat.
+
+MVP 5:
+User story: Som ägare vill jag se dagens bokningar med kund, frisör, behandling och om betalningen är klar.
+
+MVP 6:
+User story: Som ägare vill jag på sikt att kunder ska boka in själva.
 
 ---
 
