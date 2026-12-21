@@ -62,6 +62,7 @@ HÖG PRIORITET:
 3. Registrera och hitta kunder.
 4. Visa behandlingar med pris och tidsgång.
 5. Registrera betalningsstatus.
+6. Kunder ska kunna boka själva.
 
 Dessa funktioner är viktigast eftersom dem behövs för att skapa ett fungerande bokningssystem och lösa dem problem som salongen har idag.
 
