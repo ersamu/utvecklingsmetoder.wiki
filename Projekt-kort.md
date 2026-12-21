@@ -75,7 +75,7 @@ User story: Som ägare vill jag registrera kunder (namn, telefon, e-post) och hi
   * Koppla kundlistan till bokningsformuläret.
 
 
-MVP 4:
+Story 4:
 User story: Som ägare eller frisör vill jag registrera betalning med kort eller swish och se vem som inte har betalat.'
 
 * Acceptance criteria
@@ -88,7 +88,7 @@ User story: Som ägare eller frisör vill jag registrera betalning med kort elle
   * Skapa knapp/modal för att registrera betalning.
   * Lägg till filter för "Obetalda".
 
-MVP 5:
+Story 5:
 User story: Som ägare vill jag se dagens bokningar med kund, frisör, behandling och om betalningen är klar.
 
 
@@ -102,7 +102,7 @@ User story: Som ägare vill jag se dagens bokningar med kund, frisör, behandlin
   * Filtrera bokningar på dagens datum.
   * Sortera listan efter starttid och visa status.
 
-MVP 6:
+Story 6 (Framtida funktionalitet) :
 User story: Som ägare vill jag på sikt att kunder ska boka in själva.
 
 * Acceptance criteria
@@ -111,7 +111,7 @@ User story: Som ägare vill jag på sikt att kunder ska boka in själva.
 
 * Tasks  
   * Skapa en publik bokningssida skild från admin-vyn.
-  * Lägg in automatisk bekräftelse (t.ex. e-post eller SMS).
+  * Visa en bekräftelse på skärmen.
 
 ---
 
