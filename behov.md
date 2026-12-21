@@ -1,9 +1,9 @@
 # Behov 
-1. undvika dubbelbokningar så att en frisör inte behandlar två kunder på samma tid.
-2. kunna registrera kunder, hitta deras namn, telephon nummer, epost.
-3. kunna se dagens bokningar, där står vilken frisör behandlar vilken kund under den specifika tiden. 
-4. kunna registrera betalningstatus och se vilka kunder som har betalat.
-5. kunden ska kunna se behandlingarnas pris, och hur långt tid tar varje behandling.  
+1. Frisörerna undvika dubbelbokningar så att en frisör inte behandlar två kunder på samma tid.
+2. Britt-Marie vill kunna registrera kunder, hitta deras namn, telephon nummer, epost.
+3. Britt-Marie vill kunna se dagens bokningar, där står vilken frisör behandlar vilken kund under den specifika tiden. 
+4. Britt-Marie vill kunna registrera betalningsstatus och se vilka kunder som har betalat.
+5. kunden ska kunna se behandlingarnas pris, och hur långt tid tar varje behandling. vill inte blandas ihop med andra kunder med samma namn.
 
 
 # Problem
@@ -17,7 +17,8 @@
 # Antaganden
 1. systemet ska främst användas av salongens personal 
 2. personalen ska kunna registrera kunder och skapa bokningar
-3. varje behandling ska ha ett bestämt pris och en uppskattad tidsåtgång. 
+3. varje behandling ska ha ett bestämt pris och en uppskattad tidsåtgång.
+4. kunder skiljs åt med telefonnummer och e-post
 
 
 # Uppdelning av behov
