@@ -76,10 +76,31 @@ User story: Som ägare vill jag registrera kunder (namn, telefon, e-post) och hi
 
 
 MVP 4:
-User story: Som ägare eller frisör vill jag registrera betalning med kort eller swish och se vem som inte har betalat.
+User story: Som ägare eller frisör vill jag registrera betalning med kort eller swish och se vem som inte har betalat.'
+
+* Acceptance criteria
+  * En bokning kan markeras som betald med vald betalmetod (Kort eller Swish).
+  * Det syns tydligt vilka bokningar som är betalda och vilka som är obetalda.
+  * Det går att filtrera eller lista alla obetalda bokningar.
+
+* Tasks
+  * Lägg till betalningsstatus och betalmetod på varje bokning.
+  * Skapa knapp/modal för att registrera betalning.
+  * Lägg till filter för "Obetalda".
 
 MVP 5:
 User story: Som ägare vill jag se dagens bokningar med kund, frisör, behandling och om betalningen är klar.
+
+
+* Acceptance criteria
+  * Dagens datum visas som standard i en egen översiktsvy.
+  * Varje rad visar tid, kund, frisör, behandling, pris och betalningsstatus.
+  * Listan är sorterad i tidsordning (tidigast först).
+
+* Tasks
+  * Skapa en vy för "Dagens bokningar".
+  * Filtrera bokningar på dagens datum.
+  * Sortera listan efter starttid och visa status.
 
 MVP 6:
 User story: Som ägare vill jag på sikt att kunder ska boka in själva.
