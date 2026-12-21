@@ -121,16 +121,6 @@ Vi använder HTML, CSS och JS för att alla i gruppen kan använda dem. Det gör
 
 ---
 
-## Roller
-
-**Utvecklare:** Alla
-
-**Product Owner:** Erik J
-
-**Flödesansvarig:** Eric S
-
----
-
 ## Definition of Done
 
 * Det går att registerna en ny kund och koppla kunden till bokning  
