@@ -7,9 +7,16 @@ Vi följer upp arbetet för att kunna förbättra samarbetet, prioritera rätt f
 
 # Avstämning
 
+Datum: 2026-12-21
+
+Deltagare: Sepehr Shabani, Eric Samuelsson, Erik Jägare, Alan shaqif. 
+
+1. Vad har vi gjort?
+vi skapat 
+
 Datum: 2026-12-17
 
-Deltagare: Sepehr Shabani, Eric Samuelsson, Erik Jägare
+Deltagare: Sepehr Shabani, Eric Samuelsson, Erik Jägare. 
 
 1. Vad har vi gjort?
 
@@ -24,6 +31,7 @@ vi valde kanban som metod, och html,css,javascript som teknikstack.
 4. Behöver vi ändra något 
 nej inte just nu
 
+
 #  Uppföljning av risker
 
 Exempel på risker vår team ska ha koll på:
@@ -37,6 +45,9 @@ Exempel på risker vår team ska ha koll på:
 
 # Förbättringar under projektet
 
+under projektet ska vi hela tiden diskutera hur arbetet gick.
+
+1. hjälpa varandra när någon stöter på tekniska problem. 
 
 
 # Avslutande reflektion 
