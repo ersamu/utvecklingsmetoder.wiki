@@ -50,6 +50,15 @@ User story: Som ägaren eller frisör, vill jag kunna boka in en kund på en led
 MVP 2:
 User story: Som ägare vill jag hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
 
+* Acceptance criteria
+  * Det går att lägga till, ändra och ta bort en behandling
+  * Varje behandling har namn, pris och tidsåtgång (t.ex. 30 eller 60 min)..
+  * Behandlingarna går att välja direkt i bokningsformuläret.
+
+* Tasks
+  * Skapa lista/vy för behandlingar.
+  * Skapa formulär för att lägga till/redigera behandling.
+  * Koppla behandlingarnas tidslängd till bokningen i MVP 1.
 
 
 MVP 3: 
