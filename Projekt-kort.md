@@ -64,6 +64,17 @@ User story: Som ägare vill jag hålla reda på behandlingar, som klippning, fä
 MVP 3: 
 User story: Som ägare vill jag registrera kunder (namn, telefon, e-post) och hitta dem igen
 
+* Acceptance criteria
+  * Det går att spara en ny kund med namn, telefon och e-post.
+  * Det går att söka efter en kund (på namn eller telefonnummer).
+  * Registrerade kunder går att välja när man gör en bokning.
+
+* Tasks
+  * Skapa formulär för att registrera kund.
+  * Skapa sökbar kundlista.
+  * Koppla kundlistan till bokningsformuläret.
+
+
 MVP 4:
 User story: Som ägare eller frisör vill jag registrera betalning med kort eller swish och se vem som inte har betalat.
 
