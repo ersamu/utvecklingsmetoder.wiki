@@ -19,6 +19,7 @@
 2. personalen ska kunna registrera kunder och skapa bokningar
 3. varje behandling ska ha ett bestämt pris och en uppskattad tidsåtgång.
 4. kunder skiljs åt med telefonnummer och e-post
+5. klippning, färgning, slingor, permanent och skäggtrimning är olika typer av behandlingar.
 
 
 # Uppdelning av behov
