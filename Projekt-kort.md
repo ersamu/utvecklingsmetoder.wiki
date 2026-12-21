@@ -1,5 +1,3 @@
-Welcome to the utvecklingsmetoder wiki!
-
 
 |**Start datumen**|2026-12-17| 
 
@@ -12,13 +10,13 @@ Welcome to the utvecklingsmetoder wiki!
 
 ## Mål
 
-Britt-Mari vill ha en sida där man kan lätt registerna kunder, lättare att boka utan att tider crossars, kunna har koll på behandling och deras tid och priser. Ett sätt att man kan betala med kort eller swish och att man kan se vilka som inte har betalat. Man ska också kunna se dagens bokningar med kund, frisör, behandling och om betalningen är klar
+Britt-Mari vill ha en sida där man kan lätt registerna kunder, lättare att boka utan att tider krockar, kunna har koll på behandling och deras tid och priser. Ett sätt att man kan betala med kort eller swish och att man kan se vilka som inte har betalat. Man ska också kunna se dagens bokningar med kund, frisör, behandling och om betalningen är klar
 
 ---
 
 ## Syfte
 
-Syften är att effektivisera arbetet med att göra det lättare med att register kunder så att man kan ha mer koll om de betalade eller inte, har det lättare att sätta upp tider och lättare se de bokade tider. Man ska göra det lättare för arbetarna med att ha koll på allt.
+Syften är att effektivisera arbetet med att göra det lättare att registrera kunder så att man kan ha mer koll om de betalade eller inte, har det lättare att sätta upp tider och lättare se bokade tider. Man ska göra det lättare för arbetarna med att ha koll på allt.
    
 ---
 
@@ -46,8 +44,7 @@ User story: Britt-Mari vill registrera kunder (namn, telefon, e-post) och hitta 
 
 ## Metod
 
-Vi använder HTML, CSS och JS för att alla i gruppen kan använda dem. Det gör så att ingen hamnar utanför när det gäller hur koden ser ut och hur den funkar. Vi kommer att använda Copilot AI som stöd eftersom den finns i GitHub och då kan se hela koden direkt, vilket gör det bättre när vi behöver hjälp med koden. Vi använder Kanban i stället för Scrum eftersom vi inte kan ses varje dag, och vi har Teams så vi kan skriva vad vi jobbar med eller fråga vad som är kvar att göra. Scrum-möten tar mycket tid som vi kan lägga på projektet, när vi egentligen mest behöver små teammöten och korta diskussioner.
-
+Vi använder HTML, CSS och JS för att alla i gruppen kan använda dem. Det gör så att ingen hamnar utanför när det gäller hur koden ser ut och hur den fungerar. Vi kommer att använda Copilot AI som stöd eftersom den finns i GitHub och då kan se hela koden direkt, vilket gör det bättre när vi behöver hjälp med koden. Vi använder Kanban i stället för Scrum eftersom Britt-Maries krav är otydliga och kan ändras efterhand. Scrum-möten tar mycket tid som vi kan lägga på projektet, när vi egentligen mest behöver små teammöten och korta diskussioner. Tiden för projektet är begränsat.
 
 ---
 
@@ -55,9 +52,9 @@ Vi använder HTML, CSS och JS för att alla i gruppen kan använda dem. Det gör
 
 **Utvecklare:** Alla
 
-**Britt-Mari:**
+**Product Owner:** Erik J
 
-**Flöde handlare:**
+**Flödesansvarig:** Eric S
 
 ---
 
