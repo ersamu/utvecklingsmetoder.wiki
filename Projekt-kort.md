@@ -42,11 +42,10 @@ User story: Som ägaren eller frisör, vill jag kunna boka in en kund på en led
   * Tiden markeras som upptagen för den frisören.
 
 * Tasks
-
-  *Skapa formulär med val av kund, frisör, behandling och tid.
-  *Lägg in kontroll av lediga tider (inkl. att behandlingens längd inte krockar med nästa bokning).
-  *Visa felmeddelande vid dubbelbokning.
-  *Uppdatera bokningslistan direkt efter sparad bokning.
+  * Skapa formulär med val av kund, frisör, behandling och tid.
+  * Lägg in kontroll av lediga tider (inkl. att behandlingens längd inte krockar med nästa bokning).
+  * Visa felmeddelande vid dubbelbokning.
+  * Uppdatera bokningslistan direkt efter sparad bokning.
 
 MVP 2:
 User story: Som ägare vill jag hålla reda på behandlingar, som klippning, färgning, slingor, permanent och skäggtrimning, med olika pris och tid.
