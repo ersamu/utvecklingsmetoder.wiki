@@ -12,7 +12,8 @@ Datum: 2026-12-21
 Deltagare: Sepehr Shabani, Eric Samuelsson, Erik Jägare, Alan shaqif. 
 
 1. Vad har vi gjort?
-vi skapat 
+vi använde HTML,css,javascript för att skapa webbsidan. 
+vi skapat websidan eller skrivt kod för att kunna lösa Britt Maries problem. 
 
 Datum: 2026-12-17
 
