@@ -105,6 +105,14 @@ User story: Som ägare vill jag se dagens bokningar med kund, frisör, behandlin
 MVP 6:
 User story: Som ägare vill jag på sikt att kunder ska boka in själva.
 
+* Acceptance criteria
+  * Kunden kan välja behandling, frisör och ledig tid utan att behöva ringa.
+  * Kunden anger namn, telefon och e-post och får en bekräftelse.
+
+* Tasks  
+  * Skapa en publik bokningssida skild från admin-vyn.
+  * Lägg in automatisk bekräftelse (t.ex. e-post eller SMS).
+
 ---
 
 ## Metod
