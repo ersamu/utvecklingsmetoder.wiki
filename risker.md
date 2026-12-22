@@ -16,7 +16,7 @@
 
 ## Otydliga krav
 
-Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, vilka betalningsmetoder salongen har, eller hur design ska se ut
+Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, vilka betalningsmetoder salongen har, eller hur design ska se ut. Det kan komma nya önskemål.
 
 **Sannolikhet** medel
 
