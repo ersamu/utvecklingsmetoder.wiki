@@ -22,4 +22,4 @@ Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, vi
 
 **Påverkan** hög riskerar att bygga funktionalitet som inte motsvarar det Britt-Marie önskar och behöver göras om i så fall.
 
-**Åtgärd** vi gör och dokumenterar antaganden i wiki, innan vi börjar koda. Uppdaterar Kanbantavlan vid behov och gör prioriteringar.
+**Åtgärd** vi gör och dokumenterar antaganden i wiki, innan vi börjar koda. Uppdaterar Kanbantavlan regelbundet och gör prioriteringar.
