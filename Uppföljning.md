@@ -15,6 +15,15 @@ Deltagare: Sepehr Shabani, Eric Samuelsson, Erik Jägare, Alan shaqif.
 vi använde HTML,css,javascript för att skapa webbsidan. 
 vi skapat websidan eller skrivt kod för att kunna lösa Britt Maries problem. 
 
+2. Vilka problem har vi upptäckt?
+Delar av kod som inte sitter ihop med varandra.
+
+3. Vilka beslut har vi fattat?
+Ändra upplägg för programmering, istället för att alla i gruppen tar varsin del att koda.
+
+4. Behöver vi ändra något
+Använda en dator för programmering, så att koden sitter ihop och undviker merge konflikter.
+
 Datum: 2026-12-17
 
 Deltagare: Sepehr Shabani, Eric Samuelsson, Erik Jägare. 
