@@ -16,7 +16,7 @@
 
 ## Otydliga krav
 
-Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, hur betalning registreras, eller hur man hon vill skilja kunder med samma namn.
+Britt-Marie har inte specificerat t.ex. hur lång tid olika behandlingar tar, vilka betalningsmetoder salongen har, eller hur design ska se ut
 
 **Sannolikhet** medel
 
