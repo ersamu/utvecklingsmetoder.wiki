@@ -7,8 +7,6 @@ Vi följer upp arbetet för att kunna förbättra samarbetet, prioritera rätt f
 
 # Avstämning
 
-Datum: 2026-12-22
-
 Datum: 2026-12-21
 
 Deltagare: Sepehr Shabani, Eric Samuelsson, Erik Jägare, Alan shaqif. 
