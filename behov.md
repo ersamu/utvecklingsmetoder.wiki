@@ -1,5 +1,5 @@
 # Behov 
-1. Frisörerna undvika dubbelbokningar så att en frisör inte behandlar två kunder på samma tid.
+1. Frisörerna behöver undvika dubbelbokningar så att en frisör inte behandlar två kunder på samma tid.
 2. Britt-Marie vill kunna registrera kunder, hitta deras namn, telephon nummer, epost.
 3. Britt-Marie vill kunna se dagens bokningar, där står vilken frisör behandlar vilken kund under den specifika tiden. 
 4. Britt-Marie vill kunna registrera betalningsstatus och se vilka kunder som har betalat.
